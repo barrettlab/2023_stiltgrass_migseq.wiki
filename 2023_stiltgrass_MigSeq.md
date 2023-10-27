@@ -66,7 +66,7 @@ fastqc fastp/*.fastq.gz -t 30 -o fastqc_clean
 ## 8. Run multiqc on fastqc raw output
 
 ```bash
-multiqc fastqc_raw
+multiqc fastqc_clean
 ```
 
 ## 9. Create a samples file
